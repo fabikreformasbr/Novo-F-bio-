@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --fabik-charcoal: #161918;
+    --fabik-offwhite: #F8FAF9;
+    --fabik-slate: #262B29;
+    --fabik-emerald: #10B981;
+    --fabik-emerald-deep: #059669;
+
+    --fabik-surface-app: #F8FAF9;
+    --fabik-surface-card: #FFFFFF;
+    --fabik-surface-subtle: #EEF2F0;
+    --fabik-border: #E2E7E4;
+    --fabik-ink: #161918;
+    --fabik-ink-muted: #5C6561;
+    color-scheme: light;
+  }
+
+  html.dark {
+    --fabik-surface-app: #161918;
+    --fabik-surface-card: #1D2220;
+    --fabik-surface-subtle: #262B29;
+    --fabik-border: #2D3331;
+    --fabik-ink: #F8FAF9;
+    --fabik-ink-muted: #9CA6A1;
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: var(--fabik-surface-app);
+    color: var(--fabik-ink);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html.dark select,
+  html.dark select option {
+    background-color: #1D2220;
+    color: #F8FAF9;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

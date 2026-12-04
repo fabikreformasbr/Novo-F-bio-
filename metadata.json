@@ -1,0 +1,10 @@
+{
+  "name": "O último Fabik Premium — Portal do Cliente e Gestão de Manutenção - P2",
+  "description": "Sistema completo de gestão de manutenção residencial e corporativa, vistorias técnicas com protocolo e assinatura digital, agenda integrada, planos sob medida e carteira Plus Cashback.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
